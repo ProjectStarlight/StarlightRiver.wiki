@@ -1,4 +1,3 @@
-# Creating an Accessory
 So you've decided to take a ticket for creating a custom accessory for starlight river, great! This page is intended to walk you through the unique architecture and utilities we use to create your accessory easily and as self-contained as possible. You'll want to make sure you're familiar with the ``SmartAccessory`` abstract class, as well as the delegation-based architecture used to take advantage of ModPlayer and ModNPC hooks from within it.
 
 ## What is SmartAccessory?
